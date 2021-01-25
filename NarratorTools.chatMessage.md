@@ -1,4 +1,3 @@
-# NarratorTools.chatMessage
 Shortcut object for creating chat messages
 
 ### `.narrate(message: string)`
