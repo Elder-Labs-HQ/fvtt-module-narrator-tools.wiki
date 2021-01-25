@@ -1,0 +1,1 @@
+[Home](https://github.com/elizeuangelo/fvtt-module-narrator-tools/wiki)
