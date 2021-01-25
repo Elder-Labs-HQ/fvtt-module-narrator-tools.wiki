@@ -4,6 +4,10 @@ All Narrator Tools functionalities are condensed within a single object called `
 ## Public
 Most methods and properties regarding the module are hidden, but below are some public ones who could be easily accessed for interation with the module:
 
-### Properties
+* NarratorTools.chatMessage
+* NarratorTools.createChatMessage
+* NarratorTools.elements
+* NarratorTools.messageDuration
+* NarratorTools.scenery
+* NarratorTools.sharedState
 
-### Methods
