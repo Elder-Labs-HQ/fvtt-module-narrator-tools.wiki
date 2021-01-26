@@ -11,4 +11,4 @@ Most methods and properties regarding the module are private (check out the Type
 * [NarratorTools.scenery](https://github.com/elizeuangelo/fvtt-module-narrator-tools/wiki/NarratorTools.scenery) *
 * [NarratorTools.sharedState](https://github.com/elizeuangelo/fvtt-module-narrator-tools/wiki/NarratorTools.sharedState)
 
-* These methods are only acessible by the DM.
+(*) These methods are only acessible by the DM.
